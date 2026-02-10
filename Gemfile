@@ -42,7 +42,7 @@ gem 'thruster', require: false
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
 gem 'image_processing', '~> 1.2'
 gem 'devise'
-gem 'redis', '~> 4.0'
+gem 'redis', '~> 5.4'
 gem 'simple_form', '~> 5.1.0'
 
 group :development, :test do
